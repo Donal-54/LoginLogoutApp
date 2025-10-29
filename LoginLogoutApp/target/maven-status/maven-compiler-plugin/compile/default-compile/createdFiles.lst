@@ -1,0 +1,4 @@
+com\example\auth\DBConnection.class
+com\example\auth\SignupServlet.class
+com\example\auth\LoginServlet.class
+com\example\auth\LogoutServlet.class
